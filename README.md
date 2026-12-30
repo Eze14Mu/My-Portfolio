@@ -2,6 +2,8 @@
 
 A modern, responsive portfolio website for showcasing Zenvyrex's projects, skills, and creative work.
 
+[![Deploy Jekyll with GitHub Pages dependencies preinstalled](https://github.com/Eze14Mu/My-Portfolio/actions/workflows/jekyll-gh-pages.yml/badge.svg?event=check_suite)](https://github.com/Eze14Mu/My-Portfolio/actions/workflows/jekyll-gh-pages.yml)
+
 ## ✨ Features
 
 - Dark interface with purple and blue gradient accents
